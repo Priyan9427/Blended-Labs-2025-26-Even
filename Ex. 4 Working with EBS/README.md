@@ -2,9 +2,9 @@
 
 ## Author
 
-* **Name**: ________________________________
-* **Register Number**: _____________________
-* **Date of Submission**: __________________
+* **Name**: PRIYAN U
+* **Register Number**: 212224040254
+* **Date of Submission**: 31-11-2026
 
 ---
 
@@ -80,31 +80,34 @@ Reboot the EC2 instance and verify that the data stored in the EBS volume is sti
 
 (Write the steps you followed in your own words)
 
-1. ---
-2. ---
-3. ---
-4. ---
-5. ---
+1. Attach the created EBS volume to the running EC2 instance in the same Availability Zone as an additional block device.
+2. Connect to the EC2 instance via SSH and format the attached EBS volume with a file system such as `ext4`.
+3. Mount the formatted EBS volume to a directory on the instance, such as `/data` or `/mnt/ebs`.
+4. Create directories and files inside the mounted directory and write sample data to them.
+5. Reboot the EC2 instance and verify that the stored data remains intact on the mounted volume.
 
 ---
 
 ## Output Screenshots (Attach 3)
 
 ### Screenshot 1: EBS Volume Created
+<img width="1919" height="910" alt="715250873-42de36af-f018-4883-8233-58e986da618c" src="https://github.com/user-attachments/assets/a3688201-1270-49e1-899d-48fc56dd1778" />
 
-(Insert Screenshot Here)
 
 ---
 
 ### Screenshot 2: EBS Volume Attached to EC2
+<img width="1919" height="910" alt="715251119-8bfeeb16-04fc-4a77-91eb-5bcc000f971a" src="https://github.com/user-attachments/assets/b829a170-016a-4189-b115-875eae896fd6" />
+<img width="1917" height="948" alt="715252815-cc75f0d2-f681-4913-b337-c4330909a5fd" src="https://github.com/user-attachments/assets/224eed64-9798-42f7-9ca7-3f253a333f89" />
+<img width="1910" height="945" alt="715251454-5f401212-d851-4299-b926-db354c43c71a" src="https://github.com/user-attachments/assets/4b43a519-238c-4734-ae98-9205549420e7" />
 
-(Insert Screenshot Here)
 
 ---
 
 ### Screenshot 3: Mounted Volume with Data
+<img width="1919" height="848" alt="715252224-d2382d3e-5024-46eb-a89a-0cc58da58d28" src="https://github.com/user-attachments/assets/20c6968f-e2b9-4bd7-9a58-b69c8dfc19c8" />
+<img width="1915" height="961" alt="715252059-20441d76-d767-4361-a671-ca3543084df5" src="https://github.com/user-attachments/assets/90319caa-88a5-473a-97b7-c09d25a3be00" />
 
-(Insert Screenshot Here)
 
 ---
 
