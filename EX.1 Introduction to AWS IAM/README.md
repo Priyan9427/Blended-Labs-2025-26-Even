@@ -3,6 +3,13 @@
 ## Title
 Introduction to AWS Identity and Access Management (IAM)
 
+## Author
+
+**Name:** VISHAL S 
+
+**Reg No:** 212225220120
+
+**Course:** Introduction to Cloud Computing 
 
 ## Objective
 The objective of this lab is to understand how AWS Identity and Access Management (IAM) controls authentication and authorization in AWS. The lab focuses on exploring IAM users and groups, analyzing attached policies, assigning users to appropriate groups based on organizational roles, and validating permissions by testing service access.
@@ -68,10 +75,4 @@ The objective of this lab is to understand how AWS Identity and Access Managemen
 This lab provided hands-on experience with AWS IAM by demonstrating how organizations manage secure access to cloud resources. Assigning users to groups with predefined policies simplified permission management and ensured role-based access control across AWS services.
 
 
-## Author
 
-**Name:** VISHAL S 
-
-**Reg No:** 212225220120
-
-**Course:** Introduction to Cloud Computing 
