@@ -5,9 +5,9 @@ Introduction to AWS Identity and Access Management (IAM)
 
 ## Author
 
-**Name:** VISHAL S 
+**Name:** PRIYAN U
 
-**Reg No:** 212225220120
+**Reg No:** 212224040254
 
 **Course:** Introduction to Cloud Computing 
 
