@@ -3,7 +3,10 @@
 ## Title
 
 Scale and Load Balance Your Architecture
-Author : your name   Reg no : yours   Date :
+
+Author : PRIYAN U   
+Reg no : 212224040254   
+Date :5-12-2026
 
 ---
 
@@ -66,11 +69,26 @@ Students test the setup by generating traffic and observing automatic scaling an
 
 ## Workflow (To be filled by Student)
 
-Describe step-by-step how you performed this experiment in your own words.
+1. **Create AMI:** Select Web Server 1 and create an AMI named `WebServerAMI`.
+
+2. **Create Load Balancer:** Create target group `LabGroup` and Application Load Balancer `LabELB` using both public subnets.
+
+3. **Configure Auto Scaling:** Create launch template `LabConfig` and Auto Scaling group with 2 minimum, 2 desired and 6 maximum instances.
+
+4. **Test Load Balancing:** Verify instance health, access the application using the Load Balancer DNS and test Auto Scaling using CloudWatch Load Test.
+
+5. **Complete the Lab:** Terminate Web Server 1, submit the lab and check the grades.
 
 ---
 
 ## Output Screenshots 
+
+<img width="1919" height="940" alt="AUTOSCALING" src="https://github.com/user-attachments/assets/d5233171-4fa4-4a54-a982-958f44ccb0c3" />
+<img width="1919" height="942" alt="CC6" src="https://github.com/user-attachments/assets/cf198fbb-153a-402f-aff9-57b5b0b49955" />
+<img width="1919" height="944" alt="LOAD BALANCERS" src="https://github.com/user-attachments/assets/07a742c6-9d66-456b-bf19-f0db0caba98e" />
+<img width="1915" height="946" alt="CC6C" src="https://github.com/user-attachments/assets/75692c00-a013-4430-811a-27c129369de6" />
+<img width="1919" height="942" alt="TARGET GRP" src="https://github.com/user-attachments/assets/8f15c01c-ace2-414c-84b4-9b66996a9c6a" />
+<img width="1218" height="1019" alt="LOAD" src="https://github.com/user-attachments/assets/bdc17653-93bb-4db0-9fc2-8ee29cb4b057" />
 
 
 ---
